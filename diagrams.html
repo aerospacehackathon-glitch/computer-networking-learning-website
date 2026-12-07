@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Computer Networking Hub - Diagrams</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Computer Networking Learning Website</h1>
+        <p>Network Diagrams: Visual Layouts of Common Topologies</p>
+    </header>
+
+    <div class="page-layout">
+    <nav>
+        <ul class="nav-list">
+            <li><a href="index.html">Home &amp; Network Types</a></li>
+            <li><a href="devices.html">Network Devices</a></li>
+            <li><a href="topologies.html">Topologies</a></li>
+            <li><a href="diagrams.html" class="active">Diagrams</a></li>
+            <li><a href="quiz.html">Quiz &amp; Feedback</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <section class="card">
+            <h2>1. Star Topology Diagram</h2>
+            <p>All computers (PC1 to PC4) are connected to a central <strong>Switch</strong>.</p>
+            <div class="diagram-box">
+                <svg width="360" height="220" viewBox="0 0 360 220">
+                    <line x1="180" y1="110" x2="70" y2="45" stroke="#6b1d2f" stroke-width="2" />
+                    <line x1="180" y1="110" x2="290" y2="45" stroke="#6b1d2f" stroke-width="2" />
+                    <line x1="180" y1="110" x2="70" y2="175" stroke="#6b1d2f" stroke-width="2" />
+                    <line x1="180" y1="110" x2="290" y2="175" stroke="#6b1d2f" stroke-width="2" />
+
+                    <rect x="140" y="90" width="80" height="40" fill="#6b1d2f" />
+                    <text x="180" y="115" fill="white" font-size="13" text-anchor="middle">SWITCH</text>
+
+                    <rect x="35" y="25" width="70" height="32" fill="#f3e8d2" stroke="#6b1d2f" />
+                    <text x="70" y="46" fill="black" font-size="12" text-anchor="middle">PC 1</text>
+
+                    <rect x="255" y="25" width="70" height="32" fill="#f3e8d2" stroke="#6b1d2f" />
+                    <text x="290" y="46" fill="black" font-size="12" text-anchor="middle">PC 2</text>
+
+                    <rect x="35" y="160" width="70" height="32" fill="#f3e8d2" stroke="#6b1d2f" />
+                    <text x="70" y="181" fill="black" font-size="12" text-anchor="middle">PC 3</text>
+
+                    <rect x="255" y="160" width="70" height="32" fill="#f3e8d2" stroke="#6b1d2f" />
+                    <text x="290" y="181" fill="black" font-size="12" text-anchor="middle">PC 4</text>
+                </svg>
+            </div>
+        </section>
+
+        <section class="card">
+            <h2>2. Bus Topology Diagram</h2>
+            <p>All computers connect to one shared <strong>Backbone Cable</strong>.</p>
+            <div class="diagram-box">
+                <svg width="360" height="160" viewBox="0 0 360 160">
+                    <line x1="20" y1="80" x2="340" y2="80" stroke="#6b1d2f" stroke-width="4" />
+                    <line x1="80" y1="45" x2="80" y2="80" stroke="#6b1d2f" stroke-width="2" />
+                    <line x1="180" y1="80" x2="180" y2="115" stroke="#6b1d2f" stroke-width="2" />
+                    <line x1="280" y1="45" x2="280" y2="80" stroke="#6b1d2f" stroke-width="2" />
+
+                    <rect x="45" y="15" width="70" height="30" fill="#f3e8d2" stroke="#6b1d2f" />
+                    <text x="80" y="35" fill="black" font-size="12" text-anchor="middle">PC 1</text>
+
+                    <rect x="145" y="115" width="70" height="30" fill="#f3e8d2" stroke="#6b1d2f" />
+                    <text x="180" y="135" fill="black" font-size="12" text-anchor="middle">PC 2</text>
+
+                    <rect x="245" y="15" width="70" height="30" fill="#f3e8d2" stroke="#6b1d2f" />
+                    <text x="280" y="35" fill="black" font-size="12" text-anchor="middle">PC 3</text>
+                </svg>
+            </div>
+        </section>
+
+        <section class="card">
+            <h2>3. OSI Model Quick Reference (7 Layers)</h2>
+            <button type="button" id="osiBtn" class="btn" onclick="toggleBox('osiBox', 'osiBtn')">Show OSI 7 Layers</button>
+            <div id="osiBox" class="output-box hidden-box">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Layer No.</th>
+                            <th>Layer Name</th>
+                            <th>Role</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr><td>7</td><td>Application</td><td>User interface (HTTP, FTP, DNS)</td></tr>
+                        <tr><td>6</td><td>Presentation</td><td>Data format and encryption</td></tr>
+                        <tr><td>5</td><td>Session</td><td>Starts and manages communication sessions</td></tr>
+                        <tr><td>4</td><td>Transport</td><td>Reliable delivery (TCP / UDP)</td></tr>
+                        <tr><td>3</td><td>Network</td><td>IP addressing and routing (Router)</td></tr>
+                        <tr><td>2</td><td>Data Link</td><td>MAC addressing and framing (Switch)</td></tr>
+                        <tr><td>1</td><td>Physical</td><td>Cables, bits, and signals (Hub, Repeater)</td></tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+    </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

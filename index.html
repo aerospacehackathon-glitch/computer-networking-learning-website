@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Computer Networking Hub - Home &amp; Network Types</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Computer Networking Learning Website</h1>
+        <p>Simple Study Portal for B.Tech I Year (Web Technology Lab - 30261107)</p>
+    </header>
+
+    <div class="page-layout">
+    <nav>
+        <ul class="nav-list">
+            <li><a href="index.html" class="active">Home &amp; Network Types</a></li>
+            <li><a href="devices.html">Network Devices</a></li>
+            <li><a href="topologies.html">Topologies</a></li>
+            <li><a href="diagrams.html">Diagrams</a></li>
+            <li><a href="quiz.html">Quiz &amp; Feedback</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <section class="card">
+            <h2>1. What is a Computer Network?</h2>
+            <p>
+                A <strong>Computer Network</strong> is a group of two or more computers or devices
+                connected together to share data, files, and hardware resources (such as printers and
+                internet connections) using wired cables or wireless signals.
+            </p>
+        </section>
+
+        <section class="card">
+            <h2>2. Advantages of Computer Networks</h2>
+            <ul>
+                <li><strong>File &amp; Data Sharing:</strong> Users can easily send documents, photos, and videos to each other.</li>
+                <li><strong>Resource Sharing:</strong> Multiple computers can share a single printer, scanner, or server.</li>
+                <li><strong>Fast Communication:</strong> Enables emails, video calls, and instant messaging.</li>
+                <li><strong>Centralized Storage:</strong> Important files can be stored safely on one main server.</li>
+            </ul>
+        </section>
+
+        <section class="card">
+            <h2>3. Types of Computer Networks (PAN, LAN, MAN, WAN)</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Type</th>
+                        <th>Full Form</th>
+                        <th>Coverage Area</th>
+                        <th>Example</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><strong>PAN</strong></td>
+                        <td>Personal Area Network</td>
+                        <td>Up to 10 meters</td>
+                        <td>Bluetooth earphones connected to a phone</td>
+                    </tr>
+                    <tr>
+                        <td><strong>LAN</strong></td>
+                        <td>Local Area Network</td>
+                        <td>Single building or campus</td>
+                        <td>College computer lab or home Wi-Fi</td>
+                    </tr>
+                    <tr>
+                        <td><strong>MAN</strong></td>
+                        <td>Metropolitan Area Network</td>
+                        <td>Across a city</td>
+                        <td>Cable TV network in Gwalior</td>
+                    </tr>
+                    <tr>
+                        <td><strong>WAN</strong></td>
+                        <td>Wide Area Network</td>
+                        <td>Countries or whole world</td>
+                        <td>The Internet</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <section class="card">
+            <h2>4. Structured Syllabus Data (XML Integration)</h2>
+            <p>
+                Course modules are stored in a well-formed <a href="networking.xml" target="_blank">networking.xml</a> file.
+                Click the button below to load and display the XML data using JavaScript.
+            </p>
+            <button type="button" class="btn" onclick="loadXMLTopics()">Load Topics from XML</button>
+            <div id="xml-output" class="output-box">
+                <p class="muted-text">Click the button above to read data from networking.xml.</p>
+            </div>
+        </section>
+
+        <section class="card">
+            <h2>5. Quick Navigation</h2>
+            <div class="flex-cards">
+                <article class="mini-card">
+                    <h3>Network Devices</h3>
+                    <p>Learn about Router, Switch, Hub, Modem, and Repeater.</p>
+                    <a href="devices.html" class="btn-link">Go to Devices &rarr;</a>
+                </article>
+                <article class="mini-card">
+                    <h3>Topologies</h3>
+                    <p>Understand Bus, Star, Ring, Mesh, and Tree topologies.</p>
+                    <a href="topologies.html" class="btn-link">Go to Topologies &rarr;</a>
+                </article>
+                <article class="mini-card">
+                    <h3>Diagrams</h3>
+                    <p>View visual diagrams of Star, Bus, and Ring networks.</p>
+                    <a href="diagrams.html" class="btn-link">Go to Diagrams &rarr;</a>
+                </article>
+            </div>
+        </section>
+    </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

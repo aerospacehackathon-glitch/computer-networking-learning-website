@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Computer Networking Hub - Topologies</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Computer Networking Learning Website</h1>
+        <p>Network Topologies: Arrangement of Devices in a Network</p>
+    </header>
+
+    <div class="page-layout">
+    <nav>
+        <ul class="nav-list">
+            <li><a href="index.html">Home &amp; Network Types</a></li>
+            <li><a href="devices.html">Network Devices</a></li>
+            <li><a href="topologies.html" class="active">Topologies</a></li>
+            <li><a href="diagrams.html">Diagrams</a></li>
+            <li><a href="quiz.html">Quiz &amp; Feedback</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <section class="card">
+            <h2>1. What is a Network Topology?</h2>
+            <p>
+                <strong>Network Topology</strong> refers to the physical or logical layout of how
+                computers, cables, and network devices are arranged and connected to each other.
+            </p>
+        </section>
+
+        <section class="card">
+            <h2>2. Types of Network Topologies</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Topology</th>
+                        <th>Structure</th>
+                        <th>Advantage</th>
+                        <th>Disadvantage</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><strong>Bus</strong></td>
+                        <td>All computers share one single main cable (backbone)</td>
+                        <td>Low cost, easy to install</td>
+                        <td>If main cable fails, entire network stops</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Star</strong></td>
+                        <td>All computers connect to a central Hub or Switch</td>
+                        <td>Easy to find faults; one cable failure affects only one PC</td>
+                        <td>If central Switch fails, whole network goes down</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Ring</strong></td>
+                        <td>Each computer connects to two neighbors in a closed circle</td>
+                        <td>Equal access for all nodes</td>
+                        <td>Break in one link can stop the ring</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Mesh</strong></td>
+                        <td>Every computer is connected directly to every other computer</td>
+                        <td>Very reliable, no single point of failure</td>
+                        <td>Expensive and needs many cables</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Tree</strong></td>
+                        <td>Combines Star and Bus topologies in a hierarchy</td>
+                        <td>Easy to expand for large buildings</td>
+                        <td>Depends heavily on the root backbone</td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <button type="button" id="topoBtn" class="btn" onclick="toggleBox('topoExample', 'topoBtn')">Show Mesh Formula Example</button>
+            <div id="topoExample" class="output-box hidden-box">
+                <p><strong>Number of Cables in a Full Mesh Topology:</strong></p>
+                <p>Formula: <code>n * (n - 1) / 2</code> (where <code>n</code> is the number of computers)</p>
+                <p>For example, if there are <strong>5 computers</strong>, total cables needed = <code>5 * 4 / 2 = 10 cables</code>.</p>
+            </div>
+        </section>
+    </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

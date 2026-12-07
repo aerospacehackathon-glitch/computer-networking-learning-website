@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE networking_syllabus [
+    <!ELEMENT networking_syllabus (module+)>
+    <!ELEMENT module (title, description, key_concepts, difficulty)>
+    <!ATTLIST module id ID #REQUIRED>
+    <!ATTLIST module page CDATA #REQUIRED>
+    <!ELEMENT title (#PCDATA)>
+    <!ELEMENT description (#PCDATA)>
+    <!ELEMENT key_concepts (#PCDATA)>
+    <!ELEMENT difficulty (#PCDATA)>
+]>
+<networking_syllabus>
+    <module id="M1" page="index.html">
+        <title>Network Types</title>
+        <description>Introduction to computer networks and comparison of PAN, LAN, MAN, and WAN.</description>
+        <key_concepts>PAN, LAN, MAN, WAN, Resource Sharing</key_concepts>
+        <difficulty>Beginner</difficulty>
+    </module>
+
+    <module id="M2" page="devices.html">
+        <title>Network Devices</title>
+        <description>Hardware devices used to connect and manage network traffic.</description>
+        <key_concepts>Hub, Repeater, Switch, Bridge, Router, Modem</key_concepts>
+        <difficulty>Beginner</difficulty>
+    </module>
+
+    <module id="M3" page="topologies.html">
+        <title>Network Topologies</title>
+        <description>Physical and logical arrangement of computers in a network.</description>
+        <key_concepts>Bus, Star, Ring, Mesh, Tree</key_concepts>
+        <difficulty>Intermediate</difficulty>
+    </module>
+
+    <module id="M4" page="diagrams.html">
+        <title>Network Diagrams</title>
+        <description>Visual representation of Star and Bus topologies along with OSI 7 layers.</description>
+        <key_concepts>Star Diagram, Bus Diagram, OSI Model</key_concepts>
+        <difficulty>Intermediate</difficulty>
+    </module>
+
+    <module id="M5" page="quiz.html">
+        <title>Networking Quiz and Feedback</title>
+        <description>Interactive MCQ quiz and validated student feedback form.</description>
+        <key_concepts>MCQs, Score Calculation, Form Validation</key_concepts>
+        <difficulty>Beginner</difficulty>
+    </module>
+</networking_syllabus>

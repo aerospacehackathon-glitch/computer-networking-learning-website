@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Computer Networking Hub - Quiz &amp; Feedback</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Computer Networking Learning Website</h1>
+        <p>Test Your Knowledge &amp; Submit Feedback</p>
+    </header>
+
+    <div class="page-layout">
+    <nav>
+        <ul class="nav-list">
+            <li><a href="index.html">Home &amp; Network Types</a></li>
+            <li><a href="devices.html">Network Devices</a></li>
+            <li><a href="topologies.html">Topologies</a></li>
+            <li><a href="diagrams.html">Diagrams</a></li>
+            <li><a href="quiz.html" class="active">Quiz &amp; Feedback</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <section class="card">
+            <h2>1. Computer Networking Quiz (5 Questions)</h2>
+            <form id="quizForm">
+                <div class="quiz-question">
+                    <p><strong>Q1. Which network covers the largest geographical area (the Internet)?</strong></p>
+                    <label><input type="radio" name="q1" value="a"> PAN</label><br>
+                    <label><input type="radio" name="q1" value="b"> WAN</label><br>
+                    <label><input type="radio" name="q1" value="c"> LAN</label>
+                </div>
+
+                <div class="quiz-question">
+                    <p><strong>Q2. Which device connects different networks using IP addresses?</strong></p>
+                    <label><input type="radio" name="q2" value="a"> Repeater</label><br>
+                    <label><input type="radio" name="q2" value="b"> Router</label><br>
+                    <label><input type="radio" name="q2" value="c"> Hub</label>
+                </div>
+
+                <div class="quiz-question">
+                    <p><strong>Q3. In which topology are all devices connected to a central Switch or Hub?</strong></p>
+                    <label><input type="radio" name="q3" value="a"> Star Topology</label><br>
+                    <label><input type="radio" name="q3" value="b"> Bus Topology</label><br>
+                    <label><input type="radio" name="q3" value="c"> Ring Topology</label>
+                </div>
+
+                <div class="quiz-question">
+                    <p><strong>Q4. A Switch works at which layer of the OSI Model?</strong></p>
+                    <label><input type="radio" name="q4" value="a"> Layer 1 (Physical)</label><br>
+                    <label><input type="radio" name="q4" value="b"> Layer 7 (Application)</label><br>
+                    <label><input type="radio" name="q4" value="c"> Layer 2 (Data Link)</label>
+                </div>
+
+                <div class="quiz-question">
+                    <p><strong>Q5. Which topology has the highest cable cost because every node connects to every other node?</strong></p>
+                    <label><input type="radio" name="q5" value="a"> Bus</label><br>
+                    <label><input type="radio" name="q5" value="b"> Mesh</label><br>
+                    <label><input type="radio" name="q5" value="c"> Star</label>
+                </div>
+
+                <button type="button" class="btn" onclick="checkQuiz()">Submit Quiz</button>
+                <button type="reset" class="btn btn-secondary" onclick="resetQuiz()">Reset</button>
+            </form>
+
+            <div id="quizResult" class="output-box">
+                <p class="muted-text">Select your answers and click "Submit Quiz" to see your score.</p>
+            </div>
+        </section>
+
+        <section class="card">
+            <h2>2. Student Doubt &amp; Feedback Form</h2>
+            <form id="feedbackForm" onsubmit="return validateForm()">
+                <div class="form-group">
+                    <label for="studentName">Full Name:</label>
+                    <input type="text" id="studentName" placeholder="Enter your name">
+                </div>
+
+                <div class="form-group">
+                    <label for="rollNo">Roll Number:</label>
+                    <input type="text" id="rollNo" placeholder="e.g. BTCB26O1041">
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Email Address:</label>
+                    <input type="text" id="email" placeholder="e.g. student@mits.ac.in">
+                </div>
+
+                <div class="form-group">
+                    <label for="topic">Select Topic:</label>
+                    <select id="topic">
+                        <option value="Network Types">Network Types</option>
+                        <option value="Network Devices">Network Devices</option>
+                        <option value="Topologies">Topologies</option>
+                        <option value="Network Diagrams">Network Diagrams</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="message">Your Doubt or Feedback:</label>
+                    <textarea id="message" rows="4" placeholder="Write your question or feedback here..."></textarea>
+                </div>
+
+                <button type="submit" class="btn">Submit Feedback</button>
+            </form>
+
+            <div id="formMessage" class="output-box"></div>
+        </section>
+    </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

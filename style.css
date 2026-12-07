@@ -1,0 +1,255 @@
+/* Simple External CSS - Maroon & Cream Sidebar Layout */
+
+body {
+    font-family: Tahoma, Arial, sans-serif;
+    background-color: #fffdf7;
+    color: #222222;
+    margin: 0;
+    padding: 0;
+}
+
+/* Header */
+header {
+    background-color: #6b1d2f;
+    color: white;
+    padding: 16px 24px;
+    border-bottom: 4px solid #d4af37;
+}
+
+header h1 {
+    font-family: Georgia, serif;
+    margin: 0;
+    font-size: 25px;
+}
+
+header p {
+    margin: 4px 0 0 0;
+    font-size: 13px;
+    color: #f3e8d2;
+}
+
+/* Two-Column Sidebar Layout using Flexbox */
+.page-layout {
+    display: flex;
+    min-height: 85vh;
+}
+
+/* Left Sidebar Navigation */
+nav {
+    width: 220px;
+    background-color: #f3e8d2;
+    border-right: 2px solid #6b1d2f;
+    padding: 15px;
+    flex-shrink: 0;
+}
+
+.nav-list {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+}
+
+.nav-list li {
+    margin-bottom: 8px;
+}
+
+.nav-list a {
+    display: block;
+    color: #6b1d2f;
+    text-decoration: none;
+    padding: 8px 10px;
+    border-bottom: 1px solid #d8c7a8;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.nav-list a:hover {
+    background-color: #e6d5b8;
+}
+
+.nav-list a.active {
+    background-color: #6b1d2f;
+    color: white;
+}
+
+/* Right Main Content Area */
+main {
+    flex: 1;
+    padding: 20px 28px;
+    background-color: #ffffff;
+}
+
+/* Simple Section Styling (Box Model) */
+.card {
+    border-left: 4px solid #6b1d2f;
+    border-bottom: 1px solid #dddddd;
+    padding: 10px 15px 15px 15px;
+    margin-bottom: 20px;
+}
+
+.card h2 {
+    font-family: Georgia, serif;
+    color: #6b1d2f;
+    margin-top: 0;
+    font-size: 20px;
+}
+
+/* Flexbox Cards on Home Page */
+.flex-cards {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.mini-card {
+    flex: 1;
+    min-width: 200px;
+    background-color: #fffdf7;
+    border: 1px solid #c9b595;
+    padding: 12px;
+}
+
+.mini-card h3 {
+    font-family: Georgia, serif;
+    color: #6b1d2f;
+    margin-top: 0;
+    font-size: 16px;
+}
+
+/* Tables */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+
+th, td {
+    border: 1px solid #888888;
+    padding: 8px;
+    text-align: left;
+    font-size: 13px;
+}
+
+th {
+    background-color: #f3e8d2;
+    color: #6b1d2f;
+}
+
+/* Code blocks */
+code {
+    background-color: #f3eee4;
+    padding: 2px 4px;
+    font-family: monospace;
+}
+
+/* Diagram Box */
+.diagram-box {
+    text-align: center;
+    background-color: #fffdf7;
+    border: 1px solid #c9b595;
+    padding: 10px;
+    margin-top: 10px;
+}
+
+/* Buttons and Links */
+.btn {
+    background-color: #6b1d2f;
+    color: white;
+    border: none;
+    padding: 8px 14px;
+    cursor: pointer;
+    font-size: 13px;
+    margin-top: 6px;
+}
+
+.btn:hover {
+    background-color: #8a283f;
+}
+
+.btn-secondary {
+    background-color: #666666;
+    margin-left: 6px;
+}
+
+.btn-link {
+    color: #6b1d2f;
+    font-weight: bold;
+}
+
+/* Inputs and Forms */
+.search-input {
+    width: 280px;
+    padding: 6px;
+    border: 1px solid #888888;
+    margin-bottom: 10px;
+    display: block;
+}
+
+.form-group {
+    margin-bottom: 12px;
+}
+
+.form-group label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 4px;
+    font-size: 13px;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+    width: 90%;
+    padding: 6px;
+    border: 1px solid #888888;
+    font-size: 13px;
+}
+
+/* Quiz */
+.quiz-question {
+    background-color: #fffdf7;
+    border: 1px solid #d8c7a8;
+    padding: 10px;
+    margin-bottom: 10px;
+    font-size: 14px;
+}
+
+.output-box {
+    margin-top: 12px;
+    padding: 10px;
+    border: 1px solid #c9b595;
+    background-color: #fffdf7;
+    font-size: 13px;
+}
+
+.hidden-box {
+    display: none;
+}
+
+.muted-text {
+    color: #555555;
+    font-size: 13px;
+}
+
+/* Basic Responsive Design */
+@media (max-width: 768px) {
+    .page-layout {
+        flex-direction: column;
+    }
+
+    nav {
+        width: auto;
+        border-right: none;
+        border-bottom: 2px solid #6b1d2f;
+    }
+
+    .flex-cards {
+        flex-direction: column;
+    }
+
+    table {
+        display: block;
+        overflow-x: auto;
+    }
+}
